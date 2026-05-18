@@ -1,0 +1,24 @@
+# Compiled vulnerable binaries (build locally only; never commit)
+vulns/stack_overflow
+vulns/format_string
+vulns/seh_overwrite.exe
+vulns/*.o
+vulns/*.obj
+vulns/*.exe
+
+# Exploit byproducts
+exploits/payload.bin
+exploits/*.pcap
+
+# Live malware samples - never commit
+analysis/samples/
+analysis/*.bin
+analysis/*.exe
+analysis/*.dll
+
+# Editor / OS
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.idea/
